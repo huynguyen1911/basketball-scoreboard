@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basketball Scoreboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="team">
+            <h3 class="team-title">HOME</h3>
+            <div class="score" id="home-score-container">
+                <span id="home-score"></span>
+            </div>
+            <div class="buttons">
+                <button class="btn" id="home-plus-1" onclick="addHomePoints(1)">+1</button>
+                <button class="btn" id="home-plus-2" onclick="addHomePoints(2)">+2</button>
+                <button class="btn" id="home-plus-3" onclick="addHomePoints(3)">+3</button>
+            </div>
+        </div>
+        <div class="img-container">
+            <img src="./images/vs.png" alt="a versus sign" id="versus-sign">
+        </div>
+        <div class="team">
+            <h3 class="team-title">GUEST</h3>
+            <div class="score" id="guest-score-container">
+                <span id="guest-score"></span>
+            </div>
+            <div class="buttons">
+                <button class="btn" id="guest-plus-1" onclick="addGuestPoints(1)">+1</button>
+                <button class="btn" id="guest-plus-2" onclick="addGuestPoints(2)">+2</button>
+                <button class="btn" id="guest-plus-3" onclick="addGuestPoints(3)">+3</button>
+            </div>
+        </div>
+    </div>
+    <div class="reset-container">
+        <button id="reset-btn" onclick="resetScores()">Reset</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
